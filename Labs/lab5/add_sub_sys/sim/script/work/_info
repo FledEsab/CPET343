@@ -1,0 +1,587 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Ethan/Documents/CPET 343/Labs/Labs/lab5/sim/script
+Eadd_sub_8bit_tb
+Z0 w1793340341
+Z1 DPx4 work 16 core_add_sub_pkg 0 22 ;U:Y<LgBmP1_BZQLRZDPh3
+Z2 DPx4 work 17 edge_detector_pkg 0 22 _XM_0z`bTY7lLgNkG9CH91
+Z3 DPx4 work 17 double_dabble_pkg 0 22 ?VGo?=0TAOAgchY>1]Ezd2
+Z4 DPx4 work 18 bcd_to_sev_seg_pkg 0 22 5oXoA7ZEHcz125ocR5LTN1
+Z5 DPx4 work 21 synchronizer_8bit_pkg 0 22 _ikH=d2>9Dm:`0VERXFQ>0
+Z6 DPx4 work 17 generic_adder_pkg 0 22 _n=_Ln`I]:[7NKlUd?zb32
+Z7 DPx4 work 22 generic_subtractor_pkg 0 22 ?`mhPd349Mok[gQ]6Zm6B0
+Z8 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z9 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z10 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z11 dC:/Users/Ethan/Documents/CPET 343/Labs/Labs/lab5/add_sub_sys/sim/script
+Z12 8../../sim/src/add_sub_8bit_tb.vhd
+Z13 F../../sim/src/add_sub_8bit_tb.vhd
+l0
+L16
+ViJflKXMTCXBO3<1La@5gK2
+!s100 TzMJ5Tc@dgGT:DeG]V^Gf3
+Z14 OV;C;10.5b;63
+31
+Z15 !s110 1793398185
+!i10b 1
+Z16 !s108 1793398185.000000
+Z17 !s90 -reportprogress|300|-93|-work|work|../../sim/src/add_sub_8bit_tb.vhd|
+Z18 !s107 ../../sim/src/add_sub_8bit_tb.vhd|
+!i113 1
+Z19 o-93 -work work
+Z20 tExplicit 1 CvgOpt 0
+Aarch
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+R9
+R10
+Z21 DEx4 work 15 add_sub_8bit_tb 0 22 iJflKXMTCXBO3<1La@5gK2
+l61
+L19
+Z22 V;5a^X1M[]JMEHd]:XD6mc2
+Z23 !s100 JCNm0U?PaaziZcee4_WB03
+R14
+31
+R15
+!i10b 1
+R16
+R17
+R18
+!i113 1
+R19
+R20
+Ebcd_to_sev_seg
+Z24 w1793333398
+R8
+R9
+R10
+R11
+Z25 8../../src/bcd_to_sev_seg.vhd
+Z26 F../../src/bcd_to_sev_seg.vhd
+l0
+L29
+VKmk[T1NdE2`]bfFT2PjMT0
+!s100 hOe7Oz^zWTH`iV:d7U@>11
+R14
+31
+R15
+!i10b 1
+R16
+Z27 !s90 -reportprogress|300|-93|-work|work|../../src/bcd_to_sev_seg.vhd|
+Z28 !s107 ../../src/bcd_to_sev_seg.vhd|
+!i113 1
+R19
+R20
+Abeh
+R8
+R9
+R10
+DEx4 work 14 bcd_to_sev_seg 0 22 Kmk[T1NdE2`]bfFT2PjMT0
+l42
+L40
+VaS]fB;BFh^5J3h;2@C:;[0
+!s100 h9W8hRXTeea;zMT0ldPmT3
+R14
+31
+R15
+!i10b 1
+R16
+R27
+R28
+!i113 1
+R19
+R20
+Pbcd_to_sev_seg_pkg
+R9
+R10
+R24
+R11
+R25
+R26
+l0
+L11
+V5oXoA7ZEHcz125ocR5LTN1
+!s100 JT=;b7;:FCBgTJ><5J[n30
+R14
+31
+R15
+!i10b 1
+R16
+R27
+R28
+!i113 1
+R19
+R20
+Ecore_add_sub
+Z29 w1793368627
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+R9
+R10
+R11
+Z30 8../../src/core_add_sub.vhd
+Z31 F../../src/core_add_sub.vhd
+l0
+L45
+VegJC8Dhe=n=64@:J`QTJ^0
+!s100 XJ2hdWW^k4]Y]Wl[k]8EE0
+R14
+31
+R15
+!i10b 1
+R16
+Z32 !s90 -reportprogress|300|-93|-work|work|../../src/core_add_sub.vhd|
+Z33 !s107 ../../src/core_add_sub.vhd|
+!i113 1
+R19
+R20
+Acore_logic
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+R9
+R10
+DEx4 work 12 core_add_sub 0 22 egJC8Dhe=n=64@:J`QTJ^0
+l101
+L61
+VakhHCCI;a4BTK:W]DkK0O1
+!s100 D9=LLTDHEa5ljSA5I^Eb83
+R14
+31
+R15
+!i10b 1
+R16
+R32
+R33
+!i113 1
+R19
+R20
+Pcore_add_sub_pkg
+R9
+R10
+R29
+R11
+R30
+R31
+l0
+L10
+V;U:Y<LgBmP1_BZQLRZDPh3
+!s100 J9^`z@zIf2[7Uk4^UlKDj0
+R14
+31
+R15
+!i10b 1
+R16
+R32
+R33
+!i113 1
+R19
+R20
+Edouble_dabble
+Z34 w1793336484
+R8
+R9
+R10
+R11
+Z35 8../../src/double_dabble.vhd
+Z36 F../../src/double_dabble.vhd
+l0
+L26
+VGU0h_QQ_UL]j^=[5PO=KC3
+!s100 5KXIo19GJgQE]`^eP2Dh40
+R14
+31
+R15
+!i10b 1
+R16
+Z37 !s90 -reportprogress|300|-93|-work|work|../../src/double_dabble.vhd|
+Z38 !s107 ../../src/double_dabble.vhd|
+!i113 1
+R19
+R20
+Abeh
+R8
+R9
+R10
+DEx4 work 13 double_dabble 0 22 GU0h_QQ_UL]j^=[5PO=KC3
+l37
+L35
+Vk?PGTG:EY0^^dGJnc@fe31
+!s100 `68YkEZI<=66VTR^9TIPB0
+R14
+31
+R15
+!i10b 1
+R16
+R37
+R38
+!i113 1
+R19
+R20
+Pdouble_dabble_pkg
+R9
+R10
+R34
+R11
+R35
+R36
+l0
+L9
+V?VGo?=0TAOAgchY>1]Ezd2
+!s100 Tkn@4[72Z2Q]`ccMS7^0P3
+R14
+31
+R15
+!i10b 1
+R16
+R37
+R38
+!i113 1
+R19
+R20
+Eedge_detect
+Z39 w1793333210
+R9
+R10
+R11
+Z40 8../../src/edge_detector.vhd
+Z41 F../../src/edge_detector.vhd
+l0
+L26
+VW7F]6cjKm6M;X?75G=Z>b1
+!s100 JMi]Kgo`i3Oa6oQH<Ul4^1
+R14
+31
+Z42 !s110 1793336486
+!i10b 1
+Z43 !s108 1793336486.000000
+Z44 !s90 -reportprogress|300|-93|-work|work|../../src/edge_detector.vhd|
+Z45 !s107 ../../src/edge_detector.vhd|
+!i113 1
+R19
+R20
+Abehave
+R9
+R10
+DEx4 work 11 edge_detect 0 22 W7F]6cjKm6M;X?75G=Z>b1
+l42
+L37
+V3dg3e@8KomL?TbiJBMlKM0
+!s100 fCUXhlS7jR_HOhMX677EM0
+R14
+31
+R42
+!i10b 1
+R43
+R44
+R45
+!i113 1
+R19
+R20
+Eedge_detector
+Z46 w1793336759
+R9
+R10
+R11
+R40
+R41
+l0
+L26
+V>jc05:Pg>X<hVEPbcP8SY0
+!s100 ODzD39M`9U;S6L0OMjdaI0
+R14
+31
+R15
+!i10b 1
+R16
+R44
+R45
+!i113 1
+R19
+R20
+Abehave
+R9
+R10
+DEx4 work 13 edge_detector 0 22 >jc05:Pg>X<hVEPbcP8SY0
+l42
+L37
+Vd7C^n=`UFE:0dMV<;BbfY3
+!s100 92VYUN]_dBzIi4<F_7j;g0
+R14
+31
+R15
+!i10b 1
+R16
+R44
+R45
+!i113 1
+R19
+R20
+Pedge_detector_pkg
+R9
+R10
+R46
+R11
+R40
+R41
+l0
+L9
+V_XM_0z`bTY7lLgNkG9CH91
+!s100 W6AYgg3l<SOEYW5@m<fGz1
+R14
+31
+R15
+!i10b 1
+R16
+R44
+R45
+!i113 1
+R19
+R20
+Egeneric_adder
+Z47 w1793345003
+R8
+R9
+R10
+R11
+Z48 8../../src/generic_adder.vhd
+Z49 F../../src/generic_adder.vhd
+l0
+L33
+VhzGOG[iGbgZ9JPdQZk=D[0
+!s100 cI9HD=mzVo><ZGlIQCCAV3
+R14
+31
+Z50 !s110 1793398184
+!i10b 1
+Z51 !s108 1793398184.000000
+Z52 !s90 -reportprogress|300|-93|-work|work|../../src/generic_adder.vhd|
+Z53 !s107 ../../src/generic_adder.vhd|
+!i113 1
+R19
+R20
+Abeh
+R8
+R9
+R10
+DEx4 work 13 generic_adder 0 22 hzGOG[iGbgZ9JPdQZk=D[0
+l52
+L47
+VZkf;I>5OL0=kNfC>>Olj10
+!s100 ER@GgI=TGRgXGEHQiUYIh2
+R14
+31
+R50
+!i10b 1
+R51
+R52
+R53
+!i113 1
+R19
+R20
+Pgeneric_adder_pkg
+R9
+R10
+R47
+R11
+R48
+R49
+l0
+L12
+V_n=_Ln`I]:[7NKlUd?zb32
+!s100 :_Qo_F;<LPKbmR127Vg;i3
+R14
+31
+R50
+!i10b 1
+R51
+R52
+R53
+!i113 1
+R19
+R20
+Egeneric_calculator
+Z54 w1793332990
+R8
+R9
+R10
+R11
+R48
+R49
+l0
+L33
+V=SlP]3>LXfof<m28O7NSH2
+!s100 L^P^P:]zD_j@b=eal13Zc1
+R14
+31
+Z55 !s110 1793335742
+!i10b 1
+Z56 !s108 1793335742.000000
+R52
+R53
+!i113 1
+R19
+R20
+Abeh
+R8
+R9
+R10
+DEx4 work 18 generic_calculator 0 22 =SlP]3>LXfof<m28O7NSH2
+l52
+L47
+V2?5oFkUYNJX28Qn=9:8>l0
+!s100 OHNzZX[ReTRSfcZ6Y6C_X0
+R14
+31
+R55
+!i10b 1
+R56
+R52
+R53
+!i113 1
+R19
+R20
+Egeneric_subtractor
+Z57 w1793337034
+R8
+R9
+R10
+R11
+Z58 8../../src/generic_subtractor.vhd
+Z59 F../../src/generic_subtractor.vhd
+l0
+L32
+VZ:DhzY@_miR>Vi]BCC1_d3
+!s100 ;HzJ]L2AZ<cSd:j[Q^_8b0
+R14
+31
+R50
+!i10b 1
+R51
+Z60 !s90 -reportprogress|300|-93|-work|work|../../src/generic_subtractor.vhd|
+Z61 !s107 ../../src/generic_subtractor.vhd|
+!i113 1
+R19
+R20
+Abeh
+R8
+R9
+R10
+DEx4 work 18 generic_subtractor 0 22 Z:DhzY@_miR>Vi]BCC1_d3
+l51
+L46
+VZ<OSjfQUAb04d3hF7P0IT0
+!s100 koBi_EnYV0i53<@;cCMZ:1
+R14
+31
+R50
+!i10b 1
+R51
+R60
+R61
+!i113 1
+R19
+R20
+Pgeneric_subtractor_pkg
+R9
+R10
+R57
+R11
+R58
+R59
+l0
+L10
+V?`mhPd349Mok[gQ]6Zm6B0
+!s100 UQ5jaDLAK@[>a52XTX<fi3
+R14
+31
+R50
+!i10b 1
+R51
+R60
+R61
+!i113 1
+R19
+R20
+Esynchronizer_8bit
+Z62 w1793341945
+R9
+R10
+R11
+Z63 8../../src/synchronizer_8bit.vhd
+Z64 F../../src/synchronizer_8bit.vhd
+l0
+L25
+V1GSoW^@BT`NK8_X=dCBEW0
+!s100 ^@NKCMFZ=D]_ZXigMRNQX3
+R14
+31
+R15
+!i10b 1
+R16
+Z65 !s90 -reportprogress|300|-93|-work|work|../../src/synchronizer_8bit.vhd|
+Z66 !s107 ../../src/synchronizer_8bit.vhd|
+!i113 1
+R19
+R20
+Abeh
+R9
+R10
+DEx4 work 17 synchronizer_8bit 0 22 1GSoW^@BT`NK8_X=dCBEW0
+l39
+L34
+VTgQ5Y^XH?JzXZG7MVFbmj1
+!s100 [LEEg5THlUO]lbF<eL=XV3
+R14
+31
+R15
+!i10b 1
+R16
+R65
+R66
+!i113 1
+R19
+R20
+Psynchronizer_8bit_pkg
+R9
+R10
+R62
+R11
+R63
+R64
+l0
+L9
+V_ikH=d2>9Dm:`0VERXFQ>0
+!s100 KBP>a4U^hNilU]OPZ3B>@3
+R14
+31
+R15
+!i10b 1
+R16
+R65
+R66
+!i113 1
+R19
+R20

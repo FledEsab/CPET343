@@ -1,7 +1,7 @@
 -----------------------------------------------------------------------------------
 --Top
 --Designer: Ethan Saber
---Purpose:  sys absolute top
+--Purpose: top
 --Date:     10.27.26
 -----------------------------------------------------------------------------------
 
@@ -40,5 +40,15 @@ begin
             state_debug_led => o_led(3 downto 0)
 
         );
+
+
+    U_fsm: memory_controller
+         port map(
+             clk => clock_50,
+             reset_n => reset_n,
+             execute_en => exe_pulse,
+             en_result_reg
+
+);
 
 end arch;
