@@ -38,7 +38,7 @@ use ieee.std_logic_1164.ALL;
          mem_addr           :out std_logic_vector(1 downto 0);
          en_result_reg      :out std_logic_vector(0 downto 0)
     );
-    end entity;
+    end memory_controller; --end entity; works too
 
     ARCHITECTURE beh OF memory_controller IS
 
