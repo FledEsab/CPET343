@@ -5,7 +5,7 @@ use ieee.numeric_std.all;
 package memory_pkg is
 component memory is
     generic (addr_width : integer := 2;
-    data_width : integer := 4);
+    data_width : integer := 8);
 port (
     clk               : in std_logic;
     we                : in std_logic;
@@ -20,6 +20,8 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 entity memory is
+    generic (addr_width : integer := 2;
+             data_width : integer := 8);
     port (
         clk               : in  std_logic;
         we                : in std_logic;--write enable
