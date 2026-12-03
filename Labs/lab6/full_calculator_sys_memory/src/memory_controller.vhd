@@ -24,8 +24,9 @@ use ieee.numeric_std.all;
 );
     end component;
     end package memory_controller_pkg;
+
 library ieee;
-use ieee.std_logic_1164;
+use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
     ENTITY memory_controller is
 
@@ -44,7 +45,7 @@ use ieee.numeric_std.all;
 
     ARCHITECTURE beh OF memory_controller IS
 
-    TYPE fsm_states IS (current_state, idle, reset_state, write_first, write_second, write_third);
+    TYPE fsm_states IS (idle, reset_state,capture_result, write_first, write_second, write_third);
     signal addr_cnt :unsigned(1 downto 0):= "00";
 
     signal current_state, next_state: fsm_states;
@@ -61,20 +62,24 @@ use ieee.numeric_std.all;
     -------------------------------------------------------------
     --State machine transitions (state_change) + address counter
     -------------------------------------------------------------
-    state_change: process(reset_n, clk)
-    begin
-       if (reset_n = '0') then
-           current_state <= idle;
-           addr_cnt <= "00";
-       elsif rising_edge(clk) then
-           current_state <= next_state;
-        if current_state = write_first or
-          current_state = write_second or
-          current_state = write_third then
-          addr_cnt <= addr_cnt + 1;
-       end if;
-     end if;
-    end process;
+        state_change: process(reset_n, clk)
+        begin
+            if (reset_n = '0') then
+                current_state <= reset_state;
+                addr_cnt      <= "00";
+
+            elsif rising_edge(clk) then
+                current_state <= next_state;
+
+                -- increment only when leaving a write state back to idle
+                if (current_state = write_first or
+                    current_state = write_second or
+                    current_state = write_third) and
+                    next_state = idle then
+                    addr_cnt <= addr_cnt + 1;
+                end if;
+            end if;
+        end process;
     --------------------------------------------------------------
     --end state_change process
     -------------------------------------------------------------
@@ -97,52 +102,76 @@ use ieee.numeric_std.all;
         led_state     <= "00000";
     ----------------------------------------------------------------
     case(current_state) IS
-        when idle => state_led <= led_o_0;
+        when idle => led_state <= led_o_0;
         mem_write_en <= false;
         en_result_reg <= false;
         mem_addr <= std_logic_vector(addr_cnt);
         led_state <= led_o_0;
+
             --need if statement for if execute_enable = 1 go to state idle
             if execute_enable = '1' then
-              case addr_cnt is
-                 when "00" => next_state <= write_first;
-                 when "01" => next_state <= write_second;
-                 when "10" => next_state <= write_third;
-                 when others=> next_state <= write_first;
-              end case;
-            else
-              next_state <= idle;
+              --case addr_cnt is
+                 --when "00" => next_state <= write_first;
+                 --when "01" => next_state <= write_second;
+                 --when "10" => next_state <= write_third;
+                 --when others=> next_state <= write_first;
+              --end case;
+            --else
+              next_state <= capture_result;
             end if;
 
-        when reset_state
-            mem_write_en <= true;
+        when reset_state =>
             led_state <= led_o_1;
+            mem_write_en <= true;
             en_result_reg <= false;
             mem_addr <= "00";
             next_state <= idle;
-        when write_first
-            mem_write_en <= true;
-            led_state <= led_o_2;
+        when capture_result =>
+
+            led_state <= "11111";
+
+            mem_write_en  <= false;
             en_result_reg <= true;
+
+            mem_addr <= std_logic_vector(addr_cnt);
+
+            case addr_cnt is
+                when "00" => next_state <= write_first;
+                when "01" => next_state <= write_second;
+                when "10" => next_state <= write_third;
+                when others => next_state <= write_first;
+            end case;
+
+        when write_first=>
+            led_state <= led_o_2;
+            mem_write_en <= true;
+            en_result_reg <= false;
             mem_addr <= "01";
+            --IF execute_enable = '0' THEN
             next_state <= idle;
-        when write_second
-             mem_write_en <= true;
+            --end if;
+        when write_second=>
              led_state <= led_o_3;
-             en_result_reg <= true;
+             mem_write_en <= true;
+             en_result_reg <= false;
              mem_addr <= "10";
-             next_state <= idle;
-        when write_third
+            --IF execute_enable = '0' THEN
+                next_state <= idle;
+            --end if;
+        when write_third =>
              mem_write_en <= true;
              led_state <= led_o_4;
-             en_result_reg <= true;
+             en_result_reg <= false;
              mem_addr <= "11";
-             next_state <= idle;
+            --IF execute_enable = '0' THEN
+                next_state <= idle;
+            --end if;
         when others =>
              mem_write_en <= false;
              led_state <= led_o_others;
              en_result_reg <= false;
              mem_addr <= "00";
              next_state <= idle;
-    end case;
-end process;
+      end case;
+     end process;
+end beh;
